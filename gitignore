@@ -1,0 +1,49 @@
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# Java
+*.class
+*.log
+
+# Build folders
+bin/
+build/
+target/
+
+# Tomcat
+Servers/
+tomcat/
+work/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Gradle
+.gradle/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Database files
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log

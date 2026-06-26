@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Error Page</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        color: #222831; /* Dark blue-grey text */
+        background-image: url('images/restaurant.jpg'); /* Adjust the path and file extension according to your image */
+        background-size: cover; /* Ensures the image covers the entire body */
+        background-position: center center; /* Centers the image */
+        background-repeat: no-repeat; /* Prevents the image from repeating */
+        min-height: 100vh; /* Ensures the body covers the full viewport height */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; /* Vertically centers the error container */
+        align-items: center; /* Horizontally centers the error container */
+        margin: 0;
+        position: relative;
+    }
+
+    .error-container {
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        width: 300px;
+        text-align: center;
+        background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+        margin-top: auto; /* Pushes the container to the center of the available space */
+        margin-bottom: auto; /* Pushes the container to the center of the available space */
+    }
+
+    h2 {
+        margin-bottom: 1.5rem;
+        color: #ff007f; /* Light grey text */
+    }
+
+    p {
+        margin-bottom: 1.5rem;
+        color: #eeeeee; /* Light grey text */
+    }
+
+    button {
+        width: 100%;
+        padding: 0.75rem;
+        border: none;
+        border-radius: 5px;
+        background-color: #fa1a0d; /* Aqua blue button */
+        color: #eeeeee; /* Light grey text */
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    button:hover {
+        background-color: #023047; /* Darker aqua blue on hover */
+        color: #fb8500; /* Dark orange text on hover */
+    }
+
+    .footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background-color: #7df9ff;
+        text-align: center;
+        padding: 10px 0;
+        left: 0; /* Initially set to left */
+        transition: left 0.3s ease; /* Smooth transition for left property */
+    }
+
+    .return-link {
+        margin-top: 1rem;
+        display: block;
+        color: #00adb5; /* Aqua blue text */
+        text-decoration: none;
+    }
+
+    .return-link:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+    <div class="error-container">
+        <h2>Operation Failed</h2>
+        <h2>There was an error processing your request.</h2>
+        <button onclick="window.location.href='index.html'">Admin</button>
+        <br><br>
+        <button onclick="window.location.href='chef.html'">Chef</button>
+        <br><br>
+        <button onclick="window.location.href='user.html'">User</button>
+    </div>
+
+    <div class="footer">
+        <h4>&copy; 2024 BOOK MY CHEF. All Rights Reserved | Design By Heet Jain </h4>
+    </div>
+</body>
+</html>
